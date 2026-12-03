@@ -1,5 +1,5 @@
 ## Build the website
-FROM node:26.13.0 as builder
+FROM node:26.14.0 as builder
 
 USER node
 
